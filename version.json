@@ -1,0 +1,10 @@
+{
+  "version": "1.4.0",
+  "date": "2026-12-18",
+  "notes": [
+    "Botón \"Buscar actualizaciones\" en Opciones: la app avisa sola cuando hay versión nueva.",
+    "Instálala encima de la anterior: no se pierden ejércitos, partidas ni opciones."
+  ],
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/raw/main/versiones/FullSpectrumDominanceAssistant-v1.4.0.apk",
+  "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant"
+}
