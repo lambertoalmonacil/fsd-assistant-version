@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "date": "2026-12-18",
   "notes": [
-    "Móvil en vertical: ya no se superponen textos ni botones en la cabecera, las fases, las fichas, las ventanas y el editor de ejércitos.",
+    "Combate en línea por turnos: la ventana de combate se abre en los dos dispositivos; el atacante tira el ataque y el defensor tira salvaciones y daño en el suyo.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.4.1/FullSpectrumDominanceAssistant-v1.4.1.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.5.0/FullSpectrumDominanceAssistant-v1.5.0.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.4.1/FullSpectrumDominanceAssistant-v1.4.1.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.5.0/FullSpectrumDominanceAssistant-v1.5.0.exe"
 }
