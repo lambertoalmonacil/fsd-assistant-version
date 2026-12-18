@@ -5,6 +5,7 @@
     "Móvil en vertical: ya no se superponen textos ni botones en la cabecera, las fases, las fichas, las ventanas y el editor de ejércitos.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/raw/main/versiones/FullSpectrumDominanceAssistant-v1.4.1.apk",
-  "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant"
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.4.1/FullSpectrumDominanceAssistant-v1.4.1.apk",
+  "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.4.1/FullSpectrumDominanceAssistant-v1.4.1.exe"
 }
