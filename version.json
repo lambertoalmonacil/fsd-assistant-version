@@ -1,11 +1,12 @@
 {
-  "version": "1.5.0",
-  "date": "2026-12-18",
+  "version": "1.6.0",
+  "date": "2026-12-22",
   "notes": [
-    "Combate en línea por turnos: la ventana de combate se abre en los dos dispositivos; el atacante tira el ataque y el defensor tira salvaciones y daño en el suyo.",
+    "Nuevo estilo Consola táctica, efectos de impacto, rótulos de fase y sonidos.",
+    "Informe de batalla para compartir y nueva pestaña Historial.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.5.0/FullSpectrumDominanceAssistant-v1.5.0.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.6.0/FullSpectrumDominanceAssistant-v1.6.0.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.5.0/FullSpectrumDominanceAssistant-v1.5.0.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.6.0/FullSpectrumDominanceAssistant-v1.6.0.exe"
 }
