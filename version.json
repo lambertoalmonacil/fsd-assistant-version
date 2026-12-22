@@ -1,12 +1,12 @@
 {
-  "version": "1.7.0",
-  "date": "2026-12-22",
+  "version": "1.8.0",
+  "date": "2026-12-23",
   "notes": [
-    "Probabilidades antes de disparar y compartir ejércitos por QR.",
-    "Estadísticas e historial con repaso de la partida, tutorial guiado y reloj por jugador.",
+    "Muchas mejoras en la partida: interruptor de activación, elegir AD, casillas resaltadas, cartas en mosaico y dados en 3D.",
+    "Reglas de facción en el combate y objetivos del escenario como cartas.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.7.0/FullSpectrumDominanceAssistant-v1.7.0.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.0/FullSpectrumDominanceAssistant-v1.8.0.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.7.0/FullSpectrumDominanceAssistant-v1.7.0.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.0/FullSpectrumDominanceAssistant-v1.8.0.exe"
 }
