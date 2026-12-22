@@ -1,12 +1,12 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "date": "2026-12-23",
   "notes": [
-    "Muchas mejoras en la partida: interruptor de activación, elegir AD, casillas resaltadas, cartas en mosaico y dados en 3D.",
-    "Reglas de facción en el combate y objetivos del escenario como cartas.",
+    "Vista previa de ejército: toca el recuadro de un ejército para ver todas sus cartas con sus reglas.",
+    "Incluye todas las mejoras de la 1.8.0 (activación, dados 3D, reglas de facción...).",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.0/FullSpectrumDominanceAssistant-v1.8.0.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.1/FullSpectrumDominanceAssistant-v1.8.1.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.0/FullSpectrumDominanceAssistant-v1.8.0.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.8.1/FullSpectrumDominanceAssistant-v1.8.1.exe"
 }
