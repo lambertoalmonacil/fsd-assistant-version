@@ -1,13 +1,13 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "date": "2026-12-23",
   "notes": [
-    "Modo estricto con turnos: finalizar turno, pasar turno y aviso de inicio.",
-    "Modo estricto: no se pasa de fase sin lo obligatorio.",
-    "Acciones preparadas más visibles, sin vibración al repetir dados y sin la cara negra del dado.",
+    "Acciones usadas resaltadas en violeta.",
+    "Pestañas del menú en amarillo.",
+    "En el móvil, «Nuevo ejército» ya no tapa el título.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.1/FullSpectrumDominanceAssistant-v1.9.1.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.2/FullSpectrumDominanceAssistant-v1.9.2.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.1/FullSpectrumDominanceAssistant-v1.9.1.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.2/FullSpectrumDominanceAssistant-v1.9.2.exe"
 }
