@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "date": "2026-12-23",
   "notes": [
-    "Textos de las cartas en español.",
-    "Modo Casual / Estricto e idioma Español / English en Opciones.",
-    "Cartas sin huecos, dados con más tensión y desplegables abiertos cuando caben.",
+    "Modo estricto con turnos: finalizar turno, pasar turno y aviso de inicio.",
+    "Modo estricto: no se pasa de fase sin lo obligatorio.",
+    "Acciones preparadas más visibles, sin vibración al repetir dados y sin la cara negra del dado.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.0/FullSpectrumDominanceAssistant-v1.9.0.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.1/FullSpectrumDominanceAssistant-v1.9.1.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.0/FullSpectrumDominanceAssistant-v1.9.0.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.1/FullSpectrumDominanceAssistant-v1.9.1.exe"
 }
