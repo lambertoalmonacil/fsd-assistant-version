@@ -1,13 +1,11 @@
 {
-  "version": "1.9.2",
-  "date": "2026-12-23",
+  "version": "1.9.3",
+  "date": "2026-12-28",
   "notes": [
-    "Acciones usadas resaltadas en violeta.",
-    "Pestañas del menú en amarillo.",
-    "En el móvil, «Nuevo ejército» ya no tapa el título.",
+    "Opciones: la muestra de cada color de acento vuelve a verse con su color.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.2/FullSpectrumDominanceAssistant-v1.9.2.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.3/FullSpectrumDominanceAssistant-v1.9.3.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.2/FullSpectrumDominanceAssistant-v1.9.2.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.3/FullSpectrumDominanceAssistant-v1.9.3.exe"
 }
