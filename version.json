@@ -1,11 +1,11 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "date": "2026-12-28",
   "notes": [
-    "Opciones: la muestra de cada color de acento vuelve a verse con su color.",
+    "El color de acento tiñe toda la app: fondo, bordes, líneas, texto y botones.",
     "Instálala encima de la anterior: no se pierden datos."
   ],
-  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.3/FullSpectrumDominanceAssistant-v1.9.3.apk",
+  "apk": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.4/FullSpectrumDominanceAssistant-v1.9.4.apk",
   "page": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/latest",
-  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.3/FullSpectrumDominanceAssistant-v1.9.3.exe"
+  "exe": "https://github.com/lambertoalmonacil/full-spectrum-dominance-assistant/releases/download/v1.9.4/FullSpectrumDominanceAssistant-v1.9.4.exe"
 }
